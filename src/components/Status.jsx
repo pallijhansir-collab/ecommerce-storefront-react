@@ -1,0 +1,2 @@
+export function Loading(){return <div className="status"><span className="spinner"/>Loading products...</div>}
+export function ErrorMessage({message,onRetry}){return <div className="status error"><h2>Could not load products</h2><p>{message}</p>{onRetry&&<button className="button primary" onClick={onRetry}>Try again</button>}</div>}

@@ -1,0 +1,2 @@
+import {NavLink} from "react-router-dom";import {useCart} from "../context/CartContext";
+export default function Navbar(){const {cartCount}=useCart();return <header className="navbar"><div className="nav-inner"><NavLink to="/" className="brand"><span className="brand-mark">S</span>ShopEase</NavLink><nav><NavLink to="/" end>Home</NavLink><NavLink to="/cart">Cart <b className="badge">{cartCount}</b></NavLink></nav></div></header>}
